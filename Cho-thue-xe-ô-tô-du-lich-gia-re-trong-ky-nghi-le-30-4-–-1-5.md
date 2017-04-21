@@ -3,6 +3,7 @@ Bạn đang tham khảo các [Bảng giá cho thuê xe du lịch tại Hà Nội
 Để xóa tan nỗi lo lắng cho chuyến du lịch kỳ nghỉ lễ 30/4 – 1/5. Bài viết ngay dưới đây là bài toán tối ưu vô hiệu hóa cho các bạn trẻ và gia đình tiết kiệm tối đa chi phí lộ trình chuyến đi của mình.
 
 ![Cho thuê xe du lịch đi lễ hội đầu năm](http://i.imgur.com/4GcxYs8.jpg)
+
 Cho thuê xe du lịch đi lễ hội đầu năm
 
 Với sức mạnh loang tỏa của các tuyến du lịch biển, du lịch đồi núi trải dài khắp mọi nơi. Nhiều gia đình đã và đang lựa chọn cho mình những tuyến điểm du lịch ngắn ngày vào kỳ nghỉ lễ 30/4 – 1/5.
